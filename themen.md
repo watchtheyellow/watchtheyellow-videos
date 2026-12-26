@@ -1,0 +1,14 @@
+# Themen-Log (Watch the Yellow)
+Datum | Thema | Status (Entwurf, veröffentlicht, abgelehnt)
+
+2026-12 | Mars Climate Orbiter (falsche Einheit) | veröffentlicht
+2026-12 | Imperial Sugar, Zuckerstaub-Explosion 2008 | veröffentlicht
+2026-12 | Tscheljabinsk, der falsche Asteroid | veröffentlicht
+2026-12 | BA5390, Cockpitfenster | veröffentlicht
+2026-12 | Helios 522 | veröffentlicht
+2026-12-26 | FAA Ground Stop 13.11.2026 (Kurzfassung) | Entwurf in Metricool
+
+## Ideen (noch zu prüfen)
+- Balloonfest '86 Cleveland
+- Pepsi Number Fever 1992
+- Apollo 13
