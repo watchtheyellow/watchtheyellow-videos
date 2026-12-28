@@ -9,6 +9,7 @@ Datum | Thema | Status (Entwurf, veröffentlicht, abgelehnt)
 2026-12-26 | FAA Ground Stop 13.11.2026 (Kurzfassung) | Entwurf in Metricool
 2026-12-27 | ISS-Kühlpumpe, Loop B (21.–27.12.2026), Metricool-Post 488126031 | abgelehnt (zu nischig)
 2026-12-27 | Was wäre, wenn die Sonne verschwindet? Metricool-Post 488140571 | veröffentlicht (geplant 27.12. 21:00)
+2026-12-28 | JFK Runway-Incursion 2023 / FAA-Empfehlung Runway-Ansage (InFO 26016), Metricool-Post 489897902 | Entwurf
 
 ## Ideen (noch zu prüfen)
 - Balloonfest '86 Cleveland
