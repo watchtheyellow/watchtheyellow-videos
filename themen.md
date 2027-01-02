@@ -14,6 +14,7 @@ Datum | Thema | Status (Entwurf, veröffentlicht, abgelehnt)
 2026-12-30 | Silvester A: Cafébrand Volendam, Neujahrsnacht 2001 (Urteil Rechtbank Haarlem 18.7.2003), Metricool-Post 494094044, Termin 31.12. 15:00 | von Wissam gelöscht (30.12.); Neufassung (ruhiges Bild, 3D-Hook) Metricool-Post 494176213, Termin 30.12. 20:00 | veröffentlicht (geplant 30.12. 20:00, Neubau)
 2026-12-30 | Silvester B: Was wäre, wenn ganz Deutschland in derselben Sekunde zündet? (UBA-Zahlen), Metricool-Post 494094076, Termin 31.12. 20:00 | von Wissam gelöscht (30.12.); Neufassung (ruhiges Bild, 3D-Hook) Metricool-Post 494176307, Termin 31.12. 18:00 | veröffentlicht (geplant 31.12. 18:00, Neubau)
 2027-01-01 | Denver: 737 rollt während der Enteisung los, Freigabe galt Platz 1 statt Platz 5 (NTSB-Abschlussbericht DCA26LA150 vom 10.12.2026), Metricool-Post 497905236 (vorher 497670844), Termin 01.01. 21:00 | veröffentlicht (geplant 01.01. 21:00)
+2027-01-02 | Hudson (US Airways 1549): Warum nicht zurück nach LaGuardia? NTSB-Simulatortest mit 35 s Verzögerung (AAR-10/03), Metricool-Post 499401758, Termin 02.01. 21:00 | Entwurf
 
 ## Ideen (noch zu prüfen)
 - Balloonfest '86 Cleveland
